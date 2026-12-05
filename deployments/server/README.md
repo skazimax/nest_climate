@@ -12,6 +12,7 @@
 `TELEGRAM_REPORT_CHAT_IDS` он имеет приоритет, иначе используются
 `TELEGRAM_ADMIN_USER_IDS`. YDB-ключ передаётся DynamicUser через systemd
 `LoadCredential`; копия секрета не создаётся.
+С 2026-12-01 `TELEGRAM_REPORT_CHAT_IDS=-1001847149552` — Telegram-канал «egg_cam».
 
 Установка на Linux x86_64. На CPython 3.12 зависимости ставятся из
 `requirements.lock` с хешами, на другой версии Python — из `requirements.txt`
